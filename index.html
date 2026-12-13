@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en-US"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEON RIFT | Enter the Rift</title>
+<meta name="claude:search" content="Neon Rift is a fictional neon cyberpunk co-op shooter landing page. Visitors can watch a trailer modal, explore game modes, heroes and editions, and join a beta signup list. Dark, glowing sci-fi game website with animated particles. Similar to a game studio promo page."><meta name="description" content="Neon Rift is a fast, neon-soaked co-op shooter. Join the early access beta.">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#07060F;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.1);--ink:#EEF0FF;--mut:#9AA0C8;--p:#8B5CF6;--c:#22D3EE;--pk:#FF3D9A}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.6 Rajdhani,system-ui,sans-serif;overflow-x:hidden}
+#fx{position:fixed;inset:0;z-index:-1;width:100%;height:100%}
+body::before{content:'';position:fixed;inset:0;z-index:-2;background:radial-gradient(circle at 80% 10%,rgba(139,92,246,.28),transparent 45%),radial-gradient(circle at 10% 60%,rgba(34,211,238,.16),transparent 45%)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}.narrow{max-width:720px}
+h1,h2,h3,.logo,.btn,.amt{font-family:Orbitron,sans-serif}
+header{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.s{background:rgba(7,6,15,.8);backdrop-filter:blur(14px);border-color:var(--line)}
+.bar{display:flex;align-items:center;gap:22px;height:68px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:.08em;margin-right:auto}.logo b{color:var(--c)}
+nav{display:flex;gap:26px}nav a{color:var(--mut);text-decoration:none;font-weight:600;transition:color .2s}nav a:hover{color:var(--c)}
+.btn{display:inline-block;border:0;cursor:pointer;color:#fff;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.06em;padding:14px 28px;border-radius:10px;background:linear-gradient(135deg,var(--p),var(--pk));box-shadow:0 0 28px rgba(139,92,246,.5);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 44px rgba(255,61,154,.55)}.btn.sm{padding:10px 18px;font-size:12px}
+.btn.ghost{background:transparent;border:1.5px solid var(--c);box-shadow:none;color:var(--c)}.btn.ghost:hover{background:rgba(34,211,238,.12)}
+.burger{display:none;background:none;border:0;padding:8px;cursor:pointer}.burger i{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;transition:.3s}
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;padding:100px 0 60px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.chip{display:inline-flex;gap:10px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 16px;font-size:15px;color:var(--mut)}
+.chip i{width:9px;height:9px;border-radius:50%;background:var(--pk);box-shadow:0 0 0 0 var(--pk);animation:ping 1.8s infinite}@keyframes ping{70%{box-shadow:0 0 0 10px transparent}}
+h1{font-size:clamp(46px,9vw,108px);line-height:1;margin:18px 0;font-weight:900;letter-spacing:.02em;background:linear-gradient(90deg,#fff,var(--c),var(--pk),#fff);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 7s linear infinite;position:relative}
+@keyframes flow{to{background-position:300% 0}}
+.glitch::before,.glitch::after{content:attr(data-t);position:absolute;inset:0;-webkit-background-clip:text;background-clip:text;opacity:.0}
+.glitch:hover::before{opacity:.8;color:var(--c);-webkit-text-fill-color:var(--c);transform:translate(-3px,2px);clip-path:inset(0 0 55% 0)}
+.glitch:hover::after{opacity:.8;-webkit-text-fill-color:var(--pk);transform:translate(3px,-2px);clip-path:inset(55% 0 0 0)}
+.lead{color:var(--mut);font-size:21px;max-width:520px}.cta{display:flex;gap:14px;flex-wrap:wrap;margin:26px 0}
+.stats{display:flex;gap:34px;flex-wrap:wrap;margin-top:34px}.stats b{font:900 34px Orbitron;color:var(--c);display:block;line-height:1.1}.stats span{color:var(--mut);font-size:15px;text-transform:uppercase;letter-spacing:.1em}
+.art{position:relative;aspect-ratio:1;max-width:460px;margin:auto;display:grid;place-items:center;width:100%}
+.ring{position:absolute;border-radius:50%;border:1.5px solid;animation:spin linear infinite}
+.r1{inset:0;border-color:rgba(34,211,238,.5);border-style:dashed;animation-duration:30s}.r2{inset:12%;border-color:rgba(255,61,154,.5);animation-duration:20s;animation-direction:reverse}.r3{inset:24%;border-color:rgba(139,92,246,.6);border-style:dotted;animation-duration:14s}
+.ring::before{content:'';position:absolute;top:-6px;left:50%;width:12px;height:12px;border-radius:50%;background:currentColor;box-shadow:0 0 16px currentColor}.r1{color:var(--c)}.r2{color:var(--pk)}.r3{color:var(--p)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.core{width:52%;animation:bob 5s ease-in-out infinite;filter:drop-shadow(0 0 30px rgba(139,92,246,.8))}@keyframes bob{50%{transform:translateY(-16px) scale(1.04)}}
+.scroll{position:absolute;bottom:26px;left:50%;width:26px;height:42px;border:2px solid var(--mut);border-radius:14px;transform:translateX(-50%)}.scroll span{position:absolute;left:50%;top:7px;width:4px;height:8px;border-radius:3px;background:var(--c);transform:translateX(-50%);animation:sc 1.6s infinite}@keyframes sc{60%{top:22px;opacity:0}}
+.sec{padding:100px 0}.alt{background:linear-gradient(180deg,transparent,rgba(139,92,246,.07),transparent)}
+.eyebrow{color:var(--pk);font:700 14px Orbitron;letter-spacing:.25em;text-transform:uppercase;margin:0}
+h2{font-size:clamp(28px,4.4vw,46px);margin:8px 0 40px;letter-spacing:.01em}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.card,.hero-card,.price{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;transition:border-color .3s,box-shadow .3s,transform .2s;transform-style:preserve-3d}
+.card:hover,.hero-card:hover{border-color:var(--c);box-shadow:0 0 34px rgba(34,211,238,.18)}
+.card h3,.hero-card h3{margin:12px 0 6px;font-size:18px}.card p{margin:0;color:var(--mut)}.ico{font-size:34px;width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(139,92,246,.3),rgba(255,61,154,.2))}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}.tab{font:700 13px Orbitron;letter-spacing:.06em;color:var(--mut);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 22px;cursor:pointer;transition:.25s}
+.tab.on{color:#fff;background:linear-gradient(135deg,var(--p),var(--pk));border-color:transparent;box-shadow:0 0 24px rgba(139,92,246,.5)}
+.panel{display:none;grid-template-columns:1fr 1fr;gap:30px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px}.panel.on{display:grid;animation:in .5s}@keyframes in{from{opacity:0;transform:translateY(14px)}}
+.panel h3{font-size:26px;margin:0 0 8px}.panel p{color:var(--mut)}.panel ul,.price ul{padding:0;list-style:none;margin:14px 0 0}.panel li,.price li{padding:5px 0 5px 26px;position:relative}.panel li::before,.price li::before{content:'✓';position:absolute;left:0;color:var(--c);font-weight:700}
+.vis{height:240px;border-radius:16px;position:relative;overflow:hidden;border:1px solid var(--line)}.vis::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(255,255,255,.04) 3px 4px)}
+.v1{background:conic-gradient(from 0deg,#1b0f3a,#8B5CF6,#22D3EE,#1b0f3a);animation:hue 8s linear infinite}.v2{background:linear-gradient(135deg,#FF3D9A,#8B5CF6 55%,#0b1020);animation:hue 9s linear infinite}.v3{background:radial-gradient(circle at 30% 30%,#22D3EE,#0b1020 60%)}
+@keyframes hue{to{filter:hue-rotate(360deg)}}
+.hero-card{text-align:center;background:linear-gradient(180deg,color-mix(in srgb,var(--a) 14%,transparent),var(--card))}
+.av{width:90px;height:90px;border-radius:50%;margin:0 auto 8px;display:grid;place-items:center;font:900 38px Orbitron;color:#fff;background:linear-gradient(135deg,var(--a),var(--b));box-shadow:0 0 34px var(--a)}
+.hero-card small{color:var(--a);font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.hero-card .bar{display:grid;grid-template-columns:56px 1fr;align-items:center;gap:8px;margin-top:12px;font-size:14px;color:var(--mut);text-align:left}
+.hero-card .bar i{height:7px;border-radius:9px;background:rgba(255,255,255,.1);position:relative;overflow:hidden}.hero-card .bar i::after{content:'';position:absolute;inset:0;width:0;border-radius:9px;background:linear-gradient(90deg,var(--a),var(--b));transition:width 1.2s cubic-bezier(.3,1,.4,1)}.hero-card.in .bar i::after{width:var(--w)}
+.price{position:relative;display:flex;flex-direction:column}.price h3{margin:0;font-size:20px}.amt{font-size:38px;font-weight:900;margin:10px 0;color:var(--c)}.price ul{flex:1;margin-bottom:20px}
+.price.hot{border-color:var(--pk);box-shadow:0 0 44px rgba(255,61,154,.25);transform:scale(1.04)}.badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--pk);color:#fff;font:700 11px Orbitron;letter-spacing:.1em;padding:5px 14px;border-radius:99px;white-space:nowrap}
+.join{text-align:center;border:1px solid var(--line);border-radius:26px;padding:50px 26px;background:linear-gradient(135deg,rgba(139,92,246,.18),rgba(255,61,154,.12))}.join h2{margin-bottom:6px}.join p{color:var(--mut);margin:0 0 22px}
+.field{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}.field input{flex:1;min-width:220px;max-width:340px;padding:15px 18px;border-radius:10px;border:1.5px solid var(--line);background:rgba(0,0,0,.4);color:var(--ink);font:inherit}.field input:focus{outline:none;border-color:var(--c);box-shadow:0 0 0 4px rgba(34,211,238,.2)}.field input.bad{border-color:var(--pk)}
+.msg{min-height:26px;margin:14px 0 0!important;font-weight:600}.msg.ok{color:#34D399!important}.msg.err{color:var(--pk)!important}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mut);font-size:15px}.foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}.reveal.in{opacity:1;transform:none}.price.hot.reveal.in{transform:scale(1.04)}
+.modal{position:fixed;inset:0;background:rgba(3,2,10,.85);backdrop-filter:blur(8px);display:none;place-items:center;z-index:50;padding:20px}.modal.on{display:grid}
+.mbox{position:relative;width:min(820px,100%)}.x{position:absolute;right:0;top:-44px;background:none;border:0;color:#fff;font-size:26px;cursor:pointer}
+.trailer{aspect-ratio:16/9;border-radius:18px;border:1px solid var(--c);display:grid;place-items:center;align-content:center;background:radial-gradient(circle,#1a1040,#07060F);box-shadow:0 0 60px rgba(34,211,238,.3);font-family:Orbitron}
+.pulse{width:70px;height:70px;border-radius:50%;background:var(--pk);box-shadow:0 0 0 0 var(--pk);animation:ping 1.8s infinite}.pulse::after{content:'▶';display:grid;place-items:center;height:100%;color:#fff;font-size:26px}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;text-align:center}.hero-copy .cta,.stats{justify-content:center}.lead{margin:auto}.art{max-width:300px}.grid4{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:1fr}.price.hot,.price.hot.reveal.in{transform:none}.panel{grid-template-columns:1fr}
+nav{position:fixed;inset:68px 0 auto;flex-direction:column;gap:0;background:rgba(7,6,15,.97);border-bottom:1px solid var(--line);transform:translateY(-130%);transition:transform .35s}nav.on{transform:none}nav a{padding:16px 24px;border-top:1px solid var(--line)}.burger{display:block}.btn.sm{display:none}}
+@media(max-width:520px){.grid4{grid-template-columns:1fr}.sec{padding:70px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.hero-card .bar i::after{width:var(--w)}}
+</style>
+</head><body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<header id="top"><div class="wrap bar">
+  <a class="logo" href="#home"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="url(#g)" stroke-width="2.4"/><path d="M11 21V11l10 10V11" fill="none" stroke="url(#g)" stroke-width="2.4" stroke-linecap="round"/><defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#FF3D9A"/></linearGradient></defs></svg>NEON<b>RIFT</b></a>
+  <nav id="nav" aria-label="Main"><a href="#features">Features</a><a href="#modes">Modes</a><a href="#heroes">Heroes</a><a href="#editions">Editions</a></nav>
+  <a class="btn sm" href="#join">Join Beta</a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+</div></header>
+<main id="home">
+<section class="hero"><div class="wrap hero-grid">
+  <div class="hero-copy">
+    <span class="chip"><i></i> Early access opens 2027</span>
+    <h1 class="glitch" data-t="NEON RIFT">NEON RIFT</h1>
+    <p class="lead">Slip through the rift. Fight in a city that never sleeps. A fast co-op shooter built around movement, style and split-second teamwork.</p>
+    <div class="cta"><a class="btn" href="#join">Join the Beta</a><button class="btn ghost" id="play">▶ Watch Trailer</button></div>
+    <div class="stats"><div><b data-n="250">0</b><span>K Wishlists</span></div><div><b data-n="12">0</b><span>Heroes</span></div><div><b data-n="60">0</b><span>FPS Target</span></div></div>
+  </div>
+  <div class="art" aria-hidden="true"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="core"><svg viewBox="0 0 200 200"><polygon points="100,10 180,55 180,145 100,190 20,145 20,55" fill="none" stroke="url(#g2)" stroke-width="3"/><polygon points="100,45 150,72 150,128 100,155 50,128 50,72" fill="rgba(139,92,246,.18)" stroke="#22D3EE" stroke-width="2"/><path d="M78 125V75l44 50V75" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="g2" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#FF3D9A"/></linearGradient></defs></svg></div></div>
+</div><a class="scroll" href="#features" aria-label="Scroll down"><span></span></a></section>
+
+<section id="features" class="sec"><div class="wrap"><p class="eyebrow">Why Neon Rift</p><h2>Built for speed. Made for squads.</h2>
+<div class="grid4">
+<article class="card tilt reveal"><div class="ico">⚡</div><h3>Rift Dash</h3><p>Chain wall-runs, slides and rift jumps into one smooth line.</p></article>
+<article class="card tilt reveal"><div class="ico">🎯</div><h3>Precision Gunplay</h3><p>Tight, responsive shooting with 40+ customizable weapons.</p></article>
+<article class="card tilt reveal"><div class="ico">🛡️</div><h3>Squad Synergy</h3><p>Combine hero abilities to unleash devastating team combos.</p></article>
+<article class="card tilt reveal"><div class="ico">🌆</div><h3>Living City</h3><p>Dynamic weather and day-night cycles reshape every match.</p></article>
+</div></div></section>
+
+<section id="modes" class="sec alt"><div class="wrap"><p class="eyebrow">Game Modes</p><h2>Choose how you fight</h2>
+<div class="tabs" role="tablist"><button class="tab on" role="tab" data-i="0">Rift Raid</button><button class="tab" role="tab" data-i="1">Arena</button><button class="tab" role="tab" data-i="2">Co-op Siege</button></div>
+<div class="panels">
+<div class="panel on"><div><h3>Rift Raid</h3><p>Four players drop into a collapsing district, grab the core and extract before the rift seals. High risk, high reward.</p><ul><li>4 players co-op</li><li>15 minute runs</li><li>Unlockable gear</li></ul></div><div class="vis v1"></div></div>
+<div class="panel"><div><h3>Arena</h3><p>Fast 5v5 matches on compact maps built for movement. Ranked seasons with exclusive skins.</p><ul><li>5v5 ranked</li><li>8 competitive maps</li><li>Seasonal rewards</li></ul></div><div class="vis v2"></div></div>
+<div class="panel"><div><h3>Co-op Siege</h3><p>Hold the line against waves of rift creatures. Build defenses, call in drops and survive the night.</p><ul><li>Up to 4 players</li><li>Endless waves</li><li>Boss encounters</li></ul></div><div class="vis v3"></div></div>
+</div></div></section>
+
+<section id="heroes" class="sec"><div class="wrap"><p class="eyebrow">Heroes</p><h2>Pick your operative</h2>
+<div class="grid4">
+<article class="hero-card tilt reveal" style="--a:#22D3EE;--b:#8B5CF6"><div class="av">V</div><h3>Vex</h3><small>Assault</small><div class="bar"><span>Power</span><i style="--w:85%"></i></div><div class="bar"><span>Speed</span><i style="--w:70%"></i></div></article>
+<article class="hero-card tilt reveal" style="--a:#FF3D9A;--b:#8B5CF6"><div class="av">N</div><h3>Nova</h3><small>Support</small><div class="bar"><span>Power</span><i style="--w:55%"></i></div><div class="bar"><span>Speed</span><i style="--w:90%"></i></div></article>
+<article class="hero-card tilt reveal" style="--a:#F59E0B;--b:#FF3D9A"><div class="av">K</div><h3>Kade</h3><small>Tank</small><div class="bar"><span>Power</span><i style="--w:95%"></i></div><div class="bar"><span>Speed</span><i style="--w:40%"></i></div></article>
+<article class="hero-card tilt reveal" style="--a:#34D399;--b:#22D3EE"><div class="av">Z</div><h3>Zero</h3><small>Recon</small><div class="bar"><span>Power</span><i style="--w:60%"></i></div><div class="bar"><span>Speed</span><i style="--w:80%"></i></div></article>
+</div></div></section>
+
+<section id="editions" class="sec alt"><div class="wrap"><p class="eyebrow">Editions</p><h2>Choose your edition</h2>
+<div class="grid3">
+<article class="price reveal"><h3>Standard</h3><div class="amt">$29.99</div><ul><li>Full game access</li><li>Beta access</li><li>2 starter heroes</li></ul><a class="btn ghost" href="#join">Wishlist</a></article>
+<article class="price hot reveal"><span class="badge">Most popular</span><h3>Deluxe</h3><div class="amt">$49.99</div><ul><li>Everything in Standard</li><li>4 bonus heroes</li><li>Exclusive neon skins</li><li>Season pass</li></ul><a class="btn" href="#join">Wishlist</a></article>
+<article class="price reveal"><h3>Ultimate</h3><div class="amt">$69.99</div><ul><li>Everything in Deluxe</li><li>Founder badge</li><li>Soundtrack and artbook</li><li>Early access, 3 days</li></ul><a class="btn ghost" href="#join">Wishlist</a></article>
+</div></div></section>
+
+<section id="join" class="sec"><div class="wrap narrow"><div class="join reveal"><h2>Join the beta</h2><p>Be first in line. No spam, only launch news.</p>
+<form id="form" novalidate><div class="field"><input id="email" type="email" placeholder="you@example.com" aria-label="Email address" autocomplete="email"><button class="btn" type="submit">Notify me</button></div><p class="msg" id="msg" role="status"></p></form></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2027 Neon Rift. A fictional game concept.</span><span>Designed and built by Ayan Aftab</span></div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Trailer"><div class="mbox"><button class="x" id="close" aria-label="Close">✕</button><div class="trailer"><div class="pulse"></div><p>Trailer coming soon</p></div></div></div>
+<script>const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)]
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches
+// header + mobile menu
+const header=$('#top'),nav=$('#nav'),burger=$('#burger')
+addEventListener('scroll',()=>header.classList.toggle('s',scrollY>30),{passive:true})
+burger.onclick=()=>{const o=nav.classList.toggle('on');burger.setAttribute('aria-expanded',o)}
+$$('#nav a').forEach(a=>a.onclick=()=>{nav.classList.remove('on');burger.setAttribute('aria-expanded',false)})
+// reveal on scroll + hero bars
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2})
+$$('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4)*90+'ms';io.observe(el)})
+// counters
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const n=+e.target.dataset.n;if(reduce){e.target.textContent=n;return}let s=null;const f=t=>{s=s||t;const p=Math.min((t-s)/1400,1);e.target.textContent=Math.round(n*(1-Math.pow(1-p,3)));p<1&&requestAnimationFrame(f)};requestAnimationFrame(f)}))
+$$('[data-n]').forEach(el=>co.observe(el))
+// tabs
+$$('.tab').forEach(t=>t.onclick=()=>{$$('.tab').forEach(x=>x.classList.toggle('on',x===t));$$('.panel').forEach((p,i)=>p.classList.toggle('on',i==t.dataset.i))})
+// 3D tilt
+if(!reduce&&matchMedia('(hover:hover)').matches)$$('.tilt').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(700px) rotateY(${x*10}deg) rotateX(${-y*10}deg) translateY(-4px)`});c.addEventListener('mouseleave',()=>c.style.transform='')})
+// trailer modal
+const modal=$('#modal'),close=()=>modal.classList.remove('on')
+$('#play').onclick=()=>{modal.classList.add('on');$('#close').focus()};$('#close').onclick=close
+modal.onclick=e=>{if(e.target===modal)close()};addEventListener('keydown',e=>{if(e.key==='Escape')close()})
+// newsletter form with validation
+$('#form').onsubmit=e=>{e.preventDefault();const i=$('#email'),m=$('#msg'),v=i.value.trim()
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(v)){i.classList.add('bad');m.className='msg err';m.textContent='Please enter a valid email address.';i.focus();return}
+  i.classList.remove('bad');m.className='msg ok';m.textContent="You're on the list! We'll email you when the beta opens.";i.value=''}
+// particle background
+const cv=$('#fx'),cx=cv.getContext('2d');let W,H,P=[]
+function size(){W=cv.width=innerWidth;H=cv.height=innerHeight;P=Array.from({length:Math.min(70,Math.floor(W/20))},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.8+.4,v:Math.random()*.35+.1,c:['#22D3EE','#FF3D9A','#8B5CF6'][Math.random()*3|0]}))}
+function draw(){cx.clearRect(0,0,W,H);for(const p of P){p.y-=p.v;if(p.y<-5){p.y=H+5;p.x=Math.random()*W}cx.globalAlpha=.65;cx.fillStyle=p.c;cx.shadowColor=p.c;cx.shadowBlur=10;cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fill()}if(!reduce&&!document.hidden)requestAnimationFrame(draw);else if(document.hidden)document.addEventListener('visibilitychange',()=>requestAnimationFrame(draw),{once:true})}
+size();addEventListener('resize',size);draw()
+</script>
+</body></html>
